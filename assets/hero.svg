@@ -1,35 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" fill="none" role="img" aria-labelledby="title"><title id="title">Pritam Sanagapalli — ideas into systems</title><defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#111b2a"/><stop offset=".58" stop-color="#090f18"/><stop offset="1" stop-color="#101d25"/></linearGradient>
-  <radialGradient id="halo"><stop stop-color="#b9fa52" stop-opacity=".16"/><stop offset=".55" stop-color="#63d5bd" stop-opacity=".045"/><stop offset="1" stop-color="#0a111b" stop-opacity="0"/></radialGradient>
-  <linearGradient id="orbit"><stop stop-color="#d5ff80"/><stop offset=".55" stop-color="#71e2e4"/><stop offset="1" stop-color="#71e2e4" stop-opacity=".12"/></linearGradient>
-  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" stroke="#a6b8d0" stroke-opacity=".06"/></pattern>
-  <clipPath id="clip"><rect x="1" y="1" width="1278" height="518" rx="22"/></clipPath>
-</defs>
-<style>
-  .orbit{transform-origin:996px 245px;animation:orbit 42s linear infinite}
-  .orbit-back{transform-origin:996px 245px;animation:orbit 65s linear infinite reverse}
-  .cursor{animation:blink 1.8s step-end infinite}
-  @keyframes orbit{to{transform:rotate(360deg)}}
-  @keyframes blink{50%{opacity:0}}
-  @media(prefers-reduced-motion:reduce){.orbit,.orbit-back,.cursor{animation:none}}
-</style>
-<g clip-path="url(#clip)">
-<rect width="1280" height="520" fill="url(#bg)"/>
-<rect x="700" width="580" height="520" fill="url(#grid)"/>
-<circle cx="996" cy="245" r="290" fill="url(#halo)"/>
-<path d="M44 78H1236" stroke="#273346"/>
-<rect x="44" y="27" width="30" height="30" rx="7" fill="#cbff70"/>
-<text x="49" y="48" fill="#111b12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" >P</text><text x="88" y="49" fill="#dce5ed" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="600" letter-spacing="1.8">PRITAM / BUILD.LOG</text><text x="1236" y="49" fill="#9cabbf" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="400" text-anchor="end" letter-spacing="1.6">CODE. CONNECT. CREATE.</text><text x="54" y="129" fill="#b5ef72" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="16" font-weight="500" letter-spacing="3">HELLO, WORLD. I’M</text><text x="48" y="218" fill="#f4f7fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="94" font-weight="750" letter-spacing="-4">Pritam</text><text x="48" y="306" fill="#f4f7fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="86" font-weight="750" letter-spacing="-4">Sanagapalli.</text><text x="54" y="357" fill="#caff72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" >Ideas into systems.</text><text x="54" y="395" fill="#a3b3c6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" >AI, data, and the full stack in between.</text>
-<g stroke="#85b8b5" stroke-opacity=".23"><path d="M996 40V61 M996 429V450 M791 245H812 M1180 245H1201"/><circle cx="996" cy="245" r="185" stroke-dasharray="2 10"/><circle cx="996" cy="245" r="151"/></g>
-<g stroke="url(#orbit)" stroke-width="1.1" opacity=".65">
-<ellipse cx="996" cy="245" rx="130" ry="130"/>
-<ellipse cx="996" cy="245" rx="45" ry="130"/>
-<ellipse cx="996" cy="245" rx="88" ry="130"/>
-<ellipse cx="996" cy="245" rx="130" ry="42"/>
-<ellipse cx="996" cy="245" rx="130" ry="87"/>
-<path d="M866 245H1126 M996 115V375"/>
-</g>
-<g class="orbit-back"><ellipse cx="996" cy="245" rx="205" ry="65" transform="rotate(-34 996 245)" stroke="#77e7f0" stroke-opacity=".42"/><circle cx="1166" cy="132" r="4" fill="#80e8ee"/></g>
-<g class="orbit"><ellipse cx="996" cy="245" rx="211" ry="78" transform="rotate(39 996 245)" stroke="#ceff78" stroke-opacity=".7"/><circle cx="1160" cy="378" r="6" fill="#d0ff82"/><circle cx="1160" cy="378" r="13" stroke="#d0ff82" stroke-opacity=".3"/></g>
-<rect x="951" y="220" width="90" height="50" rx="12" fill="#0b1720" stroke="#6f9275"/>
-<text x="996" y="254" fill="#d2ff86" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="27" font-weight="600" text-anchor="middle">&lt;/&gt;</text><path d="M44 441H1236" stroke="#273346"/><text x="54" y="482" fill="#98acbf" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="400" letter-spacing="1.2">RETRIEVAL / KNOWLEDGE GRAPHS / ML SYSTEMS</text><text x="1208" y="482" fill="#c9ff7a" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="500" text-anchor="end" letter-spacing="1.4">ALWAYS BUILDING</text><rect class="cursor" x="1224" y="468" width="9" height="15" fill="#c9ff7a"/></g><rect x="1" y="1" width="1278" height="518" rx="22" stroke="#2a3a49"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Pritam Sanagapalli — Aim high. Keep exploring.</title>
+  <desc id="desc">A spaceship takes off from Earth, reaches the stars, and follows an endless figure-eight flight through the sky. A reminder to keep aiming higher.</desc>
+  <defs>
+    <linearGradient id="space" x1="0" y1="0" x2="1280" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#111b2a"/><stop offset=".55" stop-color="#090f1c"/><stop offset="1" stop-color="#0b1b2c"/></linearGradient>
+    <radialGradient id="nebula"><stop stop-color="#37609c" stop-opacity=".23"/><stop offset="1" stop-color="#1e335c" stop-opacity="0"/></radialGradient>
+    <radialGradient id="atmosphere"><stop offset=".64" stop-color="#5cdfff" stop-opacity="0"/><stop offset=".74" stop-color="#5cdfff" stop-opacity=".20"/><stop offset="1" stop-color="#3b94e8" stop-opacity="0"/></radialGradient>
+    <radialGradient id="ocean" cx=".28" cy=".25" r=".85"><stop stop-color="#367dba"/><stop offset=".58" stop-color="#18517c"/><stop offset="1" stop-color="#0b263f"/></radialGradient>
+    <linearGradient id="night"><stop offset=".3" stop-color="#03101f" stop-opacity="0"/><stop offset="1" stop-color="#020712" stop-opacity=".88"/></linearGradient>
+    <linearGradient id="flight" x1="800" y1="160" x2="1210" y2="280" gradientUnits="userSpaceOnUse"><stop stop-color="#78e7f2"/><stop offset=".5" stop-color="#b7f297"/><stop offset="1" stop-color="#e3ff92"/></linearGradient>
+    <linearGradient id="hull" x1="0" y1="-12" x2="0" y2="12" gradientUnits="userSpaceOnUse"><stop stop-color="#fcffef"/><stop offset=".5" stop-color="#e2efeb"/><stop offset="1" stop-color="#86a5ba"/></linearGradient>
+    <linearGradient id="exhaust"><stop stop-color="#87e3ef" stop-opacity="0"/><stop offset=".65" stop-color="#9ff7c0" stop-opacity=".75"/><stop offset="1" stop-color="#ecffc0"/></linearGradient>
+    <filter id="soft-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+    <clipPath id="panel"><rect x="1" y="1" width="1278" height="578" rx="22"/></clipPath>
+    <clipPath id="planet"><circle r="72"/></clipPath>
+    <g id="spark"><path d="M0-9 2-2 9 0 2 2 0 9-2 2-9 0-2-2Z" fill="currentColor"/></g>
+    <g id="rocket">
+      <g class="flame"><path d="M-18-6Q-43-9-62 0Q-43 9-18 6Z" fill="url(#exhaust)" opacity=".75"/><path d="M-18-4Q-32-5-43 0Q-32 5-18 4Z" fill="#eaffc1"/></g>
+      <path d="M-12-7-23-18-6-15 5-9M-12 7-23 18-6 15 5 9" fill="#b4ef79" stroke="#d8ffb0" stroke-width=".8" stroke-linejoin="round"/>
+      <path d="M-20-7Q7-16 29 0Q7 16-20 7Z" fill="url(#hull)" stroke="#e3f2ee" stroke-width=".8"/>
+      <path d="M18-6Q25-3 29 0Q25 3 18 6Z" fill="#caff7b"/>
+      <circle cx="4" cy="0" r="5.4" fill="#0d324d" stroke="#6ee4ed" stroke-width="1.8"/>
+      <path d="M1-2 4-3" stroke="#e4ffff" stroke-width="1.2" stroke-linecap="round"/>
+      <path d="M-20-6V6" stroke="#476779" stroke-width="3"/>
+    </g>
+  </defs>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+    .mono{font-family:SFMono-Regular,Consolas,"Liberation Mono",monospace}
+    .twinkle{animation:twinkle 4s ease-in-out infinite alternate}
+    .late{animation-delay:-2.4s}
+    .flame{transform-origin:-18px 0;animation:thrust .24s ease-in-out infinite alternate}
+    .still-ship{display:none}
+    @keyframes twinkle{from{opacity:.35}to{opacity:1}}
+    @keyframes thrust{from{transform:scaleX(.8) scaleY(.85)}to{transform:scaleX(1.08) scaleY(1.1)}}
+    @media(prefers-reduced-motion:reduce){.twinkle,.flame{animation:none}.moving-ship{display:none}.still-ship{display:inline}}
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="1280" height="580" fill="url(#space)"/>
+    <ellipse cx="1020" cy="238" rx="320" ry="240" fill="url(#nebula)"/>
+    <path d="M44 78H1236M44 510H1236" stroke="#28364b"/>
+    <rect x="44" y="27" width="30" height="30" rx="7" fill="#cbff70"/>
+    <text x="49" y="48" fill="#111b12" font-size="20" font-weight="800">P</text>
+    <text class="mono" x="88" y="49" fill="#dce5ed" font-size="15" font-weight="600" letter-spacing="1.8">PRITAM / FLIGHT.LOG</text>
+    <text class="mono" x="1236" y="49" fill="#9cabbf" font-size="14" text-anchor="end" letter-spacing="1.6">THE JOURNEY KEEPS GOING.</text>
+    <text class="mono" x="54" y="143" fill="#b5ef72" font-size="16" font-weight="500" letter-spacing="3">HELLO, WORLD. I’M</text>
+    <text x="48" y="238" fill="#f4f7fc" font-size="94" font-weight="750" letter-spacing="-4">Pritam</text>
+    <text x="48" y="326" fill="#f4f7fc" font-size="86" font-weight="750" letter-spacing="-4">Sanagapalli.</text>
+    <text x="54" y="388" fill="#caff72" font-size="31" font-weight="600" letter-spacing="-.6">Aim high. Keep exploring.</text>
+    <text x="54" y="428" fill="#a3b3c6" font-size="20">AI, data, and the full stack in between.</text>
+    <g fill="#b9d1ea">
+      <circle cx="766" cy="115" r="1.6" opacity=".5"/><circle cx="851" cy="105" r="1" opacity=".5"/><circle cx="926" cy="131" r="1.5" opacity=".5"/>
+      <circle cx="1017" cy="108" r="1.3" opacity=".7"/><circle cx="1208" cy="110" r="1.4" opacity=".5"/><circle cx="1167" cy="313" r="1.5" opacity=".6"/>
+      <circle cx="1215" cy="385" r="1" opacity=".5"/><circle cx="963" cy="334" r="1.3" opacity=".7"/><circle cx="740" cy="269" r="1.3" opacity=".6"/>
+      <circle cx="770" cy="338" r="1" opacity=".45"/><circle cx="1237" cy="271" r="1" opacity=".65"/><circle cx="1097" cy="325" r="1" opacity=".5"/>
+      <circle cx="1045" cy="416" r="1.2" opacity=".4"/><circle cx="1158" cy="455" r="1.3" opacity=".4"/>
+    </g>
+    <g class="twinkle" color="#dfffad"><use href="#spark" x="1123" y="113"/></g>
+    <g class="twinkle late" color="#94e5f8"><use href="#spark" x="766" y="197"/><use href="#spark" x="1219" y="344"/></g>
+    <circle cx="1123" cy="113" r="18" fill="#dfffad" opacity=".14" filter="url(#soft-glow)"/>
+    <!-- Earth: atmosphere, ocean, continents, cloud bands, and the night side. -->
+    <g transform="translate(842 422)">
+      <circle r="101" fill="url(#atmosphere)"/>
+      <circle r="73" fill="#377f9b" stroke="#7ee9f5" stroke-opacity=".7"/>
+      <g clip-path="url(#planet)">
+        <circle r="72" fill="url(#ocean)"/>
+        <g fill="#79bfa2" stroke="#a1d5b4" stroke-width=".5">
+          <path d="M-62-41-48-55-31-61-19-53-23-42-12-34-17-23-32-21-38-9-48-12-51-28-61-30Z"/>
+          <path d="M-35-6-19-10-6 0-2 14-10 22-8 34-18 56-27 46-29 29-38 13Z"/>
+          <path d="M5-57 21-62 39-53 45-39 34-31 22-33 16-23 2-27-4-40Z"/>
+          <path d="M12-21 31-26 47-12 51 2 38 12 34 31 21 47 12 30 8 11-1-1Z"/>
+          <path d="M39-48 64-42 78-24 67-7 48-13 41-29Z"/>
+          <path d="M48 35 64 28 76 41 66 54 51 51Z"/>
+        </g>
+        <g stroke="#e6f9ff" stroke-opacity=".3" stroke-width="3" stroke-linecap="round"><path d="M-63-34Q-40-48-17-38M-6-49Q15-58 34-50M-69 6Q-53-2-40 1M-2 27Q12 19 28 24M30-3Q50-12 66-4M-36 55Q-15 62 5 55"/></g>
+        <circle r="72" fill="url(#night)"/>
+      </g>
+    </g>
+    <path d="M842 348V334" stroke="#d4ff9b" stroke-width="2"/>
+    <ellipse cx="842" cy="348" rx="9" ry="2.5" fill="#dcffc0" opacity=".6"/>
+    <path d="M842 338C834 290 822 265 850 223C873 185 932 172 982 214" stroke="#8bcbca" stroke-opacity=".3" stroke-dasharray="3 7"/>
+    <path d="M982 214C1035 258 1145 291 1190 238C1249 167 1131 111 1069 154C1028 183 1008 220 956 250C885 291 796 249 821 197C850 136 929 168 982 214" stroke="url(#flight)" stroke-opacity=".09" stroke-width="8"/>
+    <path d="M982 214C1035 258 1145 291 1190 238C1249 167 1131 111 1069 154C1028 183 1008 220 956 250C885 291 796 249 821 197C850 136 929 168 982 214" stroke="url(#flight)" stroke-opacity=".5" stroke-width="1.3"/>
+    <text class="mono" x="990" y="365" fill="#c4f78b" font-size="13" letter-spacing="2">NO LIMIT TO THE SKY.</text>
+    <text class="mono" x="990" y="389" fill="#869db6" font-size="12" letter-spacing="1.1">THE JOURNEY NEVER ENDS.</text>
+    <!-- The launch plays once; the flight continues around the stars forever. -->
+    <g class="moving-ship" opacity="0">
+      <set attributeName="opacity" to="1" begin="0s" dur="6s"/>
+      <animateMotion dur="6s" begin="0s" fill="freeze" rotate="auto" calcMode="spline" keyTimes="0;1" keySplines=".42 0 .58 1" keyPoints="0;1" path="M842 338C834 290 822 265 850 223C873 185 932 172 982 214"/>
+      <use href="#rocket"/>
+    </g>
+    <g class="moving-ship" opacity="0">
+      <set attributeName="opacity" to="1" begin="6s" fill="freeze"/>
+      <animateMotion dur="14s" begin="6s" repeatCount="indefinite" rotate="auto" path="M982 214C1035 258 1145 291 1190 238C1249 167 1131 111 1069 154C1028 183 1008 220 956 250C885 291 796 249 821 197C850 136 929 168 982 214"/>
+      <use href="#rocket"/>
+    </g>
+    <g class="still-ship" transform="translate(1140 265) rotate(-8)"><use href="#rocket"/></g>
+    <text class="mono" x="54" y="550" fill="#98acbf" font-size="14" letter-spacing="1.2">ROOTED ON EARTH. REACHING FOR THE STARS.</text>
+    <text class="mono" x="1236" y="550" fill="#c9ff7a" font-size="14" text-anchor="end" letter-spacing="1.4">DREAM / BUILD / REPEAT</text>
+  </g>
+  <rect x="1" y="1" width="1278" height="578" rx="22" stroke="#2a3a49"/>
+</svg>

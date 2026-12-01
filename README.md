@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" alt="Pritam Sanagapalli — ideas into systems. AI, data, and full-stack development." width="100%" />
+  <img src="./assets/hero.svg" alt="Pritam Sanagapalli — Aim high. Keep exploring. A spaceship launches from Earth and endlessly flies among the stars." width="100%" />
 </p>
 
 <p align="center">
