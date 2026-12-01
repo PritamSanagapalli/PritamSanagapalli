@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" fill="none" role="img" aria-labelledby="title"><title id="title">Pritam Sanagapalli — ideas into systems</title><defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="520" gradientUnits="userSpaceOnUse"><stop stop-color="#111b2a"/><stop offset=".58" stop-color="#090f18"/><stop offset="1" stop-color="#101d25"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#b9fa52" stop-opacity=".16"/><stop offset=".55" stop-color="#63d5bd" stop-opacity=".045"/><stop offset="1" stop-color="#0a111b" stop-opacity="0"/></radialGradient>
+  <linearGradient id="orbit"><stop stop-color="#d5ff80"/><stop offset=".55" stop-color="#71e2e4"/><stop offset="1" stop-color="#71e2e4" stop-opacity=".12"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" stroke="#a6b8d0" stroke-opacity=".06"/></pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="1278" height="518" rx="22"/></clipPath>
+</defs>
+<style>
+  .orbit{transform-origin:996px 245px;animation:orbit 42s linear infinite}
+  .orbit-back{transform-origin:996px 245px;animation:orbit 65s linear infinite reverse}
+  .cursor{animation:blink 1.8s step-end infinite}
+  @keyframes orbit{to{transform:rotate(360deg)}}
+  @keyframes blink{50%{opacity:0}}
+  @media(prefers-reduced-motion:reduce){.orbit,.orbit-back,.cursor{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+<rect width="1280" height="520" fill="url(#bg)"/>
+<rect x="700" width="580" height="520" fill="url(#grid)"/>
+<circle cx="996" cy="245" r="290" fill="url(#halo)"/>
+<path d="M44 78H1236" stroke="#273346"/>
+<rect x="44" y="27" width="30" height="30" rx="7" fill="#cbff70"/>
+<text x="49" y="48" fill="#111b12" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" >P</text><text x="88" y="49" fill="#dce5ed" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="600" letter-spacing="1.8">PRITAM / BUILD.LOG</text><text x="1236" y="49" fill="#9cabbf" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="14" font-weight="400" text-anchor="end" letter-spacing="1.6">CODE. CONNECT. CREATE.</text><text x="54" y="129" fill="#b5ef72" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="16" font-weight="500" letter-spacing="3">HELLO, WORLD. I’M</text><text x="48" y="218" fill="#f4f7fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="94" font-weight="750" letter-spacing="-4">Pritam</text><text x="48" y="306" fill="#f4f7fc" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="86" font-weight="750" letter-spacing="-4">Sanagapalli.</text><text x="54" y="357" fill="#caff72" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="28" font-weight="500" >Ideas into systems.</text><text x="54" y="395" fill="#a3b3c6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" >AI, data, and the full stack in between.</text>
+<g stroke="#85b8b5" stroke-opacity=".23"><path d="M996 40V61 M996 429V450 M791 245H812 M1180 245H1201"/><circle cx="996" cy="245" r="185" stroke-dasharray="2 10"/><circle cx="996" cy="245" r="151"/></g>
+<g stroke="url(#orbit)" stroke-width="1.1" opacity=".65">
+<ellipse cx="996" cy="245" rx="130" ry="130"/>
+<ellipse cx="996" cy="245" rx="45" ry="130"/>
+<ellipse cx="996" cy="245" rx="88" ry="130"/>
+<ellipse cx="996" cy="245" rx="130" ry="42"/>
+<ellipse cx="996" cy="245" rx="130" ry="87"/>
+<path d="M866 245H1126 M996 115V375"/>
+</g>
+<g class="orbit-back"><ellipse cx="996" cy="245" rx="205" ry="65" transform="rotate(-34 996 245)" stroke="#77e7f0" stroke-opacity=".42"/><circle cx="1166" cy="132" r="4" fill="#80e8ee"/></g>
+<g class="orbit"><ellipse cx="996" cy="245" rx="211" ry="78" transform="rotate(39 996 245)" stroke="#ceff78" stroke-opacity=".7"/><circle cx="1160" cy="378" r="6" fill="#d0ff82"/><circle cx="1160" cy="378" r="13" stroke="#d0ff82" stroke-opacity=".3"/></g>
+<rect x="951" y="220" width="90" height="50" rx="12" fill="#0b1720" stroke="#6f9275"/>
+<text x="996" y="254" fill="#d2ff86" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="27" font-weight="600" text-anchor="middle">&lt;/&gt;</text><path d="M44 441H1236" stroke="#273346"/><text x="54" y="482" fill="#98acbf" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="400" letter-spacing="1.2">RETRIEVAL / KNOWLEDGE GRAPHS / ML SYSTEMS</text><text x="1208" y="482" fill="#c9ff7a" font-family="SFMono-Regular,Consolas,Liberation Mono,monospace" font-size="15" font-weight="500" text-anchor="end" letter-spacing="1.4">ALWAYS BUILDING</text><rect class="cursor" x="1224" y="468" width="9" height="15" fill="#c9ff7a"/></g><rect x="1" y="1" width="1278" height="518" rx="22" stroke="#2a3a49"/></svg>
